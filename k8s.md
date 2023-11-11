@@ -4,8 +4,8 @@
 
 ручное управление pod:
 
-`kubectl get pods`
-`kubectl run hello --generator=run-pod/v1 --image=nginx:latest --port=80`
+`kubectl get pods`\
+`kubectl run hello --generator=run-pod/v1 --image=nginx:latest --port=80`\
 `kubectl delete pods hello`
 
 инфо по pod:
