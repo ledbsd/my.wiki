@@ -1,4 +1,7 @@
 ### nodes
+
+`kubectl get nodes`
+
 ### cluster
 ### pods
 
@@ -10,12 +13,12 @@
 
 инфо по pod:
 
-`kubectl describe pods hello`
+`kubectl describe pods hello`\
 `kubectl logs hello`
 
 зайти в pod:
 
-`kubectl exec hello date`
+`kubectl exec hello date`\
 `kubectl exec -it hello bash`
 
 проброс порта
@@ -24,7 +27,7 @@
 
 управление манифестом:
 
-`kubectl apply -f myfile.yaml`
+`kubectl apply -f myfile.yaml`\
 `kubectl delete -f myfile.yaml`
 
 ### deployments
